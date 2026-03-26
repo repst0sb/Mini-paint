@@ -1,0 +1,4 @@
+wMouse_X          dw     ?
+wMouse_Y          dw     ?
+wMouse_PrevX      dw     ?
+wMouse_PrevY      dw     ?
